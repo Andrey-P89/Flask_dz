@@ -1,0 +1,23 @@
+### Создать объявление
+POST http://127.0.0.1:5000/ad/
+Content-Type: application/json
+
+{
+    "title": "Продам гараж",
+    "description": "Недорого",
+    "owner_id": 1
+}
+
+### Получить объявление
+GET http://127.0.0.1:5000/ad/1
+
+### Обновить объявление
+PATCH http://127.0.0.1:5000/ad/1
+Content-Type: application/json
+
+{
+    "title": "Срочно продам гараж"
+}
+
+### Удалить объявление
+DELETE http://127.0.0.1:5000/ad/1
